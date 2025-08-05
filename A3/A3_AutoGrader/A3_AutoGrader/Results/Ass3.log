@@ -1,0 +1,13 @@
+[*] Testing client with server.cpp
+[✓] Handshake with server.cpp successful
+[*] Testing client with server2.cpp
+[✓] Handshake with server2.cpp successful
+[*] Testing client with server3.cpp
+[✗] Handshake with server3.cpp failed
+[+] Server listening on port 12345...
+[+] TCP Flags:  SYN: 1 ACK: 0 FIN: 0 RST: 0 PSH: 0 SEQ: 200
+[+] Received SYN from 127.0.0.1
+[+] Sent SYN-ACK
+[+] TCP Flags:  SYN: 0 ACK: 1 FIN: 0 RST: 0 PSH: 0 SEQ: 600
+------
+[+] Grading complete for /tmp/tmp.I41N62Y7Fg/client.cpp
